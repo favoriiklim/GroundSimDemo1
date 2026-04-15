@@ -18,7 +18,7 @@ public struct TelemetryPacket
     public float MagTorqueCurrentX; 
     public float MagTorqueCurrentY;
     public float MagTorqueCurrentZ;
-    public float SystemTemperature;
+    public float SystemTemperature; //kelvin
     
     //gyro
     public float GyroX;

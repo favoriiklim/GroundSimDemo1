@@ -24,4 +24,5 @@ public struct TelemetryPacket
     public float GyroX;
     public float GyroY;
     public float GyroZ;
+    
 }
